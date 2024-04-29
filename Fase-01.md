@@ -12,10 +12,10 @@ Para solucionar o problema, a lanchonete irá investir em um sistema de autoaten
 
 Os clientes são apresentados a uma interface de seleção na qual podem optar por se identificarem via CPF, se cadastrarem com nome, e-mail ou não se identificar, podendo montar o combo na seguinte sequência, sendo todas elas opcionais:
 
-1. Lanche
-2. Acompanhamento
-3. Bebida
-4. Sobremesa
+* Lanche
+* Acompanhamento
+* Bebida
+* Sobremesa
 (Em cada etapa é exibido o nome, descrição e preço de cada produto)
 
 
@@ -26,11 +26,10 @@ O sistema deverá possuir uma opção de pagamento integrada para MVP. A forma d
 # Acompanhamento
 
 Uma vez que o pedido é confirmado e pago, ele é enviado para a cozinha para ser preparado. Simultaneamente deve aparecer em um monitor para o cliente acompanhar o progresso do seu pedido com as seguintes etapas:
-
-Recebido
-Em preparação
-Pronto
-Finalizado
+* Recebido
+* Em preparação
+* Pronto
+* Finalizado
 
 
 # Entrega
@@ -45,10 +44,10 @@ Com a identificação dos clientes o estabelecimento pode trabalhar em campanhas
 Gerenciar produtos e categorias
 
 Os produtos dispostos para escolha do cliente serão gerenciados pelo estabelecimento, definindo nome, categoria, preço, descrição e imagens. Para esse sistema teremos categorias fixas:
-> Lanche
-> Acompanhamento
-> Bebida
-> Sobremesa
+* Lanche
+* Acompanhamento
+* Bebida
+* Sobremesa
 
 # Acompanhamento de pedidos
 Deve ser possível acompanhar os pedidos em andamento e tempo de espera de cada pedido.
